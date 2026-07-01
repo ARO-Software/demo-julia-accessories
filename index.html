@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Julia · Fine Accessories Boutique — Amman</title>
+<meta name="description" content="Julia Accessories — an elegant accessories boutique in Amman. Earrings, necklaces, bracelets, rings, watches & gifts, curated with care." />
+<meta name="theme-color" content="#f7f1e8" />
+
+<!-- Fonts: distinctive serif display + refined sans body + tasteful Arabic -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================
+   JULIA ACCESSORIES — image-free boutique art direction
+   Champagne / ivory · charcoal · gold + rose-gold hairlines
+   ============================================================ */
+:root{
+  --ivory:#f7f1e8;
+  --ivory-2:#f2e9db;
+  --champagne:#ece0cd;
+  --charcoal:#26221e;
+  --charcoal-soft:#4a433c;
+  --ink:#1c1915;
+  --gold:#b8935a;
+  --gold-deep:#9c7434;
+  --rose:#c9a08e;
+  --rose-deep:#b6836d;
+  --line:rgba(184,147,90,.30);
+  --line-soft:rgba(38,34,30,.10);
+  --white-glow:rgba(255,255,255,.55);
+  --shadow-lg:0 30px 70px -30px rgba(60,44,20,.35);
+  --shadow-sm:0 12px 30px -18px rgba(60,44,20,.4);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Jost",system-ui,sans-serif;
+  --arabic:"Amiri",serif;
+  --maxw:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);
+  color:var(--charcoal);
+  background:var(--ivory);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px;border-radius:2px}
+
+/* atmospheric gradient-mesh background layer */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(60% 55% at 15% 8%, rgba(201,160,142,.22), transparent 60%),
+    radial-gradient(55% 50% at 92% 12%, rgba(184,147,90,.20), transparent 58%),
+    radial-gradient(70% 60% at 85% 95%, rgba(201,160,142,.16), transparent 60%),
+    linear-gradient(180deg,var(--ivory),var(--ivory-2));
+}
+/* fine grain overlay for texture */
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");
+}
+
+.wrap{width:min(100% - 2.4rem, var(--maxw));margin-inline:auto}
+.eyebrow{
+  font-family:var(--sans);font-weight:500;
+  letter-spacing:.42em;text-transform:uppercase;
+  font-size:clamp(.62rem,1.6vw,.72rem);color:var(--gold-deep);
+}
+.section-title{
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(2.1rem,7vw,3.6rem);line-height:1.02;color:var(--ink);
+  letter-spacing:.01em;
+}
+.section-title em{font-style:italic;color:var(--gold-deep)}
+.lede{
+  font-size:clamp(1rem,2.6vw,1.15rem);color:var(--charcoal-soft);
+  max-width:56ch;font-weight:300;
+}
+
+/* gold hairline divider with center diamond */
+.rule{display:flex;align-items:center;gap:.9rem;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.rule svg{flex:none}
+
+/* ---------------- HEADER ---------------- */
+.site-header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  padding:1.2rem 0;
+  transition:padding .4s var(--ease),background .4s var(--ease),box-shadow .4s var(--ease);
+}
+.site-header.scrolled{
+  padding:.55rem 0;
+  background:rgba(247,241,232,.82);
+  backdrop-filter:blur(14px) saturate(1.2);
+  box-shadow:0 1px 0 var(--line-soft),0 12px 30px -24px rgba(60,44,20,.5);
+}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:.6rem;font-family:var(--serif);font-size:1.5rem;font-weight:600;letter-spacing:.02em;color:var(--ink)}
+.brand .mark{width:26px;height:26px;color:var(--gold-deep)}
+.nav-links{display:none;gap:2rem;align-items:center}
+.nav-links a{
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+  color:var(--charcoal-soft);position:relative;padding:.3rem 0;transition:color .3s;
+}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold-deep);transition:width .35s var(--ease)}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:.5rem;
+  min-height:44px;padding:.55rem 1.15rem;border-radius:999px;
+  background:var(--charcoal);color:var(--ivory);
+  font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+  transition:transform .3s var(--ease),background .3s;
+}
+.nav-cta:hover{transform:translateY(-2px);background:var(--ink)}
+.nav-cta svg{width:16px;height:16px}
+
+/* ---------------- HERO ---------------- */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:center;
+  padding:8.5rem 0 4rem;overflow:hidden;
+}
+.hero-inner{position:relative;z-index:2;text-align:center;width:100%}
+.hero .badge{
+  display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1.8rem;
+  padding:.4rem .9rem;border:1px solid var(--line);border-radius:999px;
+  background:var(--white-glow);backdrop-filter:blur(4px);
+  font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--charcoal-soft);font-weight:500;
+}
+.hero .badge .star{color:var(--gold-deep)}
+
+.logotype{
+  font-family:var(--serif);font-weight:500;color:var(--ink);
+  font-size:clamp(4.6rem,26vw,13rem);line-height:.86;letter-spacing:.01em;
+  position:relative;display:inline-block;
+}
+.logotype .dot{color:var(--rose-deep)}
+.logotype-sub{
+  display:block;margin-top:.4rem;
+  font-family:var(--sans);font-weight:400;
+  font-size:clamp(.78rem,3.4vw,1.05rem);letter-spacing:.55em;text-transform:uppercase;
+  color:var(--gold-deep);padding-left:.55em;
+}
+.hero-tagline{
+  margin:2rem auto 0;max-width:34ch;
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(1.25rem,5vw,1.9rem);line-height:1.35;color:var(--charcoal-soft);
+}
+.hero-ar{margin-top:.5rem;font-family:var(--arabic);direction:rtl;font-size:clamp(1rem,4vw,1.35rem);color:var(--gold-deep)}
+.hero-actions{margin-top:2.5rem;display:flex;flex-direction:column;gap:.9rem;align-items:center}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  min-height:52px;padding:.9rem 1.9rem;border-radius:999px;
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s;
+  border:1px solid transparent;white-space:nowrap;
+}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{
+  background:linear-gradient(135deg,#1f8f5f,#25b869);color:#fff;
+  box-shadow:0 18px 40px -18px rgba(31,143,95,.7);
+}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 26px 50px -18px rgba(31,143,95,.8)}
+.btn-ghost{
+  background:transparent;color:var(--ink);border-color:var(--gold);
+}
+.btn-ghost:hover{transform:translateY(-3px);background:var(--gold);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-dark{background:var(--charcoal);color:var(--ivory)}
+.btn-dark:hover{transform:translateY(-3px);background:var(--ink);box-shadow:var(--shadow-sm)}
+
+/* floating decorative jewellery motifs in hero */
+.float{position:absolute;color:var(--gold);opacity:.4;pointer-events:none;z-index:1}
+.float.f1{top:16%;left:6%;width:64px;animation:drift 9s var(--ease) infinite}
+.float.f2{top:24%;right:8%;width:52px;color:var(--rose);animation:drift 11s var(--ease) infinite reverse}
+.float.f3{bottom:18%;left:12%;width:44px;color:var(--rose);animation:drift 8s var(--ease) infinite}
+.float.f4{bottom:22%;right:10%;width:70px;animation:drift 12s var(--ease) infinite reverse}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-16px) rotate(6deg)}}
+
+.scroll-hint{
+  position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:.5rem;z-index:2;
+  font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--charcoal-soft);
+}
+.scroll-hint .line{width:1px;height:38px;background:linear-gradient(var(--gold),transparent);animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{0%,100%{transform:scaleY(.4);opacity:.4;transform-origin:top}50%{transform:scaleY(1);opacity:1;transform-origin:top}}
+
+/* ---------------- SECTIONS ---------------- */
+section{position:relative}
+.pad{padding:clamp(4.5rem,11vw,8rem) 0}
+
+/* ABOUT */
+.about-grid{display:grid;gap:2.5rem}
+.about-copy p{margin-top:1.3rem;font-weight:300;font-size:clamp(1rem,2.7vw,1.12rem);color:var(--charcoal-soft)}
+.about-copy p .drop{font-family:var(--serif);font-size:2.2em;line-height:.7;float:left;margin:.1em .12em 0 0;color:var(--gold-deep);font-weight:600}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+.stat{text-align:center;padding:1.4rem .5rem;border:1px solid var(--line);border-radius:14px;background:var(--white-glow)}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(1.8rem,7vw,2.6rem);font-weight:600;color:var(--gold-deep);line-height:1}
+.stat span{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--charcoal-soft)}
+
+/* aside card with jewellery motif */
+.about-aside{
+  position:relative;border-radius:22px;padding:2.4rem;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 20% 0%,rgba(201,160,142,.35),transparent 60%),
+    linear-gradient(160deg,var(--champagne),var(--ivory-2));
+  border:1px solid var(--line);box-shadow:var(--shadow-lg);
+  display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.2rem;
+}
+.about-aside .necklace{width:min(78%,240px);color:var(--gold-deep)}
+.about-aside h3{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.5rem,5vw,2rem);color:var(--ink)}
+.about-aside p{font-weight:300;color:var(--charcoal-soft);max-width:34ch}
+.about-aside .sig{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--gold-deep)}
+
+/* COLLECTIONS */
+.sec-head{text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.1rem;margin-bottom:3rem}
+.cards{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.card{
+  position:relative;border-radius:18px;padding:2rem 1.7rem;overflow:hidden;
+  background:linear-gradient(165deg,rgba(255,255,255,.6),rgba(236,224,205,.5));
+  border:1px solid var(--line);
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .5s;
+  min-height:210px;display:flex;flex-direction:column;justify-content:space-between;
+}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;
+  background:radial-gradient(90% 70% at 100% 0%,rgba(184,147,90,.16),transparent 55%);
+  opacity:0;transition:opacity .5s}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:var(--gold)}
+.card:hover::after{opacity:1}
+.card:hover .card-icon{transform:translateY(-4px) rotate(-4deg);color:var(--gold-deep)}
+.card-icon{width:56px;height:56px;color:var(--gold);transition:transform .5s var(--ease),color .5s}
+.card-num{position:absolute;top:1.4rem;right:1.6rem;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--line);color:rgba(184,147,90,.5)}
+.card h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.4rem,4vw,1.7rem);color:var(--ink);margin-top:.4rem}
+.card .ar{font-family:var(--arabic);direction:rtl;color:var(--gold-deep);font-size:1rem;margin-top:.15rem}
+.card p{font-weight:300;font-size:.94rem;color:var(--charcoal-soft);margin-top:.6rem}
+
+/* FEATURED / BESPOKE showcase — pure CSS/SVG */
+.showcase{
+  position:relative;border-radius:26px;overflow:hidden;
+  padding:clamp(3rem,9vw,5.5rem) clamp(1.5rem,6vw,4rem);
+  background:
+    radial-gradient(80% 120% at 85% 15%,rgba(201,160,142,.35),transparent 55%),
+    radial-gradient(70% 100% at 10% 90%,rgba(184,147,90,.28),transparent 55%),
+    linear-gradient(155deg,#2c2620,#191612);
+  color:var(--ivory);box-shadow:var(--shadow-lg);
+  display:grid;gap:2.5rem;align-items:center;
+}
+.showcase .eyebrow{color:var(--rose)}
+.showcase h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:#fbf6ee}
+.showcase h2 em{font-style:italic;color:var(--rose)}
+.showcase p{font-weight:300;color:rgba(247,241,232,.78);max-width:46ch;margin-top:1.1rem}
+.showcase .btn{margin-top:1.8rem}
+.showcase-art{position:relative;display:flex;justify-content:center;align-items:center;min-height:280px}
+/* rotating gem centrepiece */
+.gem-stage{position:relative;width:min(78%,320px);aspect-ratio:1}
+.gem-ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(201,160,142,.35)}
+.gem-ring.r2{inset:12%;border-color:rgba(184,147,90,.4)}
+.gem-ring.r3{inset:24%;border-style:dashed;border-color:rgba(201,160,142,.3)}
+.gem-spin{position:absolute;inset:0;animation:spin 26s linear infinite}
+.gem-spin.rev{animation:spin 34s linear infinite reverse;inset:12%}
+.gem-dot{position:absolute;top:-5px;left:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:var(--rose);box-shadow:0 0 14px var(--rose)}
+.gem-spin.rev .gem-dot{background:var(--gold);box-shadow:0 0 14px var(--gold)}
+.gem-core{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--rose);animation:breathe 6s var(--ease) infinite}
+.gem-core svg{width:44%;filter:drop-shadow(0 0 18px rgba(201,160,142,.5))}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+
+/* HOURS + MAP */
+.visit-grid{display:grid;gap:1.4rem}
+.map-shell{
+  position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);background:var(--champagne);min-height:320px;
+}
+.map-shell iframe{width:100%;height:100%;min-height:320px;border:0;display:block;filter:grayscale(.15) contrast(1.02)}
+.visit-card{
+  border:1px solid var(--line);border-radius:20px;padding:2.2rem;
+  background:var(--white-glow);backdrop-filter:blur(4px);
+  display:flex;flex-direction:column;gap:1.4rem;box-shadow:var(--shadow-sm);
+}
+.visit-card h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,5vw,2rem);color:var(--ink)}
+.visit-row{display:flex;gap:.9rem;align-items:flex-start}
+.visit-row svg{width:22px;height:22px;color:var(--gold-deep);flex:none;margin-top:.15rem}
+.visit-row .k{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);font-weight:500}
+.visit-row .v{font-weight:300;color:var(--charcoal-soft);font-size:.98rem}
+.visit-row .v .ar{display:block;font-family:var(--arabic);direction:rtl;color:var(--charcoal)}
+.hours-note{
+  padding:1rem 1.1rem;border-left:2px solid var(--gold);border-radius:6px;
+  background:rgba(184,147,90,.08);
+}
+.hours-note .en{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--ink)}
+.hours-note .ar{font-family:var(--arabic);direction:rtl;color:var(--gold-deep);margin-top:.15rem}
+
+/* CONTACT */
+.contact{
+  position:relative;text-align:center;border-radius:26px;overflow:hidden;
+  padding:clamp(3.5rem,10vw,6rem) clamp(1.5rem,6vw,3rem);
+  background:
+    radial-gradient(70% 90% at 50% 0%,rgba(201,160,142,.3),transparent 60%),
+    linear-gradient(160deg,var(--champagne),var(--ivory-2));
+  border:1px solid var(--line);box-shadow:var(--shadow-lg);
+}
+.contact h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,8vw,3.8rem);line-height:1.02;color:var(--ink)}
+.contact h2 em{font-style:italic;color:var(--gold-deep)}
+.contact p{margin:1.2rem auto 0;max-width:42ch;font-weight:300;color:var(--charcoal-soft);font-size:clamp(1rem,2.7vw,1.12rem)}
+.contact .phone{display:block;margin-top:.4rem;font-family:var(--serif);font-size:clamp(1.3rem,5vw,1.8rem);color:var(--gold-deep);letter-spacing:.04em}
+.contact-actions{margin-top:2.4rem;display:flex;flex-direction:column;gap:.9rem;align-items:center}
+
+/* FOOTER */
+.site-footer{padding:3.5rem 0 2.5rem;border-top:1px solid var(--line-soft);margin-top:clamp(3rem,8vw,5rem)}
+.footer-grid{display:grid;gap:2rem;text-align:center}
+.footer-brand{display:flex;flex-direction:column;align-items:center;gap:.7rem}
+.footer-brand .mark{width:34px;color:var(--gold-deep)}
+.footer-brand .name{font-family:var(--serif);font-size:1.7rem;font-weight:600;color:var(--ink)}
+.footer-brand .tag{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep)}
+.footer-meta{font-weight:300;color:var(--charcoal-soft);font-size:.9rem}
+.footer-meta a{color:var(--gold-deep);border-bottom:1px solid var(--line);transition:color .3s}
+.footer-meta a:hover{color:var(--ink)}
+.credits{
+  margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--line-soft);
+  display:flex;flex-direction:column;gap:.4rem;align-items:center;
+  font-size:.82rem;color:var(--charcoal-soft);
+}
+.credits .aro{font-weight:500;letter-spacing:.06em}
+.credits .aro a{color:var(--gold-deep)}
+.credits .ar{font-family:var(--arabic);direction:rtl}
+.credits .portfolio{font-size:.78rem}
+.credits .portfolio a{color:var(--gold-deep);border-bottom:1px solid var(--line)}
+
+/* ---------------- REVEAL ---------------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-d="1"]{transition-delay:.08s}
+.reveal[data-d="2"]{transition-delay:.16s}
+.reveal[data-d="3"]{transition-delay:.24s}
+.reveal[data-d="4"]{transition-delay:.32s}
+
+/* hero entrance */
+.hero-anim{opacity:0;transform:translateY(20px);animation:heroIn 1s var(--ease) forwards}
+.hero-anim.d1{animation-delay:.15s}
+.hero-anim.d2{animation-delay:.35s}
+.hero-anim.d3{animation-delay:.6s}
+.hero-anim.d4{animation-delay:.85s}
+@keyframes heroIn{to{opacity:1;transform:none}}
+
+/* ---------------- RESPONSIVE (mobile-first → up) ---------------- */
+@media(min-width:640px){
+  .hero-actions,.contact-actions{flex-direction:row;justify-content:center}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;text-align:left;align-items:center}
+  .footer-brand{align-items:flex-start}
+  .footer-meta{text-align:right}
+}
+@media(min-width:900px){
+  .nav-links{display:flex}
+  .about-grid{grid-template-columns:1.3fr .9fr;align-items:center}
+  .about-stats{margin-top:0}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .showcase{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1.15fr .85fr;align-items:stretch}
+  .map-shell,.visit-card{min-height:420px}
+  .map-shell iframe{min-height:420px}
+}
+
+/* ---------------- REDUCED MOTION ---------------- */
+@media(prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none}
+  .hero-anim{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Julia Accessories home">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 2l2.4 4.2 4.8.9-3.4 3.5.7 4.8L12 18l-4.5 2.4.7-4.8L4.8 12l4.8-1L12 2z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+      </svg>
+      Julia
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">Story</a>
+      <a href="#collections">Collections</a>
+      <a href="#bespoke">Bespoke</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/962796510216" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.9c0 1.9.5 3.76 1.46 5.4L2 22l4.85-1.27a9.9 9.9 0 0 0 5.19 1.48h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.88.76.77-2.8-.2-.29a8.23 8.23 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42l-.48-.01c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+      Say Hello
+    </a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<main id="top">
+<section class="hero" id="hero">
+  <!-- floating jewellery motifs -->
+  <svg class="float f1" viewBox="0 0 60 60" fill="none" aria-hidden="true"><circle cx="30" cy="22" r="10" stroke="currentColor" stroke-width="1.3"/><path d="M30 32v14M22 46h16" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+  <svg class="float f2" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M30 6l6 10-6 10-6-10 6-10z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M24 16h12" stroke="currentColor" stroke-width="1.3"/></svg>
+  <svg class="float f3" viewBox="0 0 60 60" fill="none" aria-hidden="true"><circle cx="30" cy="30" r="16" stroke="currentColor" stroke-width="1.3"/><circle cx="30" cy="30" r="8" stroke="currentColor" stroke-width="1.3"/></svg>
+  <svg class="float f4" viewBox="0 0 60 60" fill="none" aria-hidden="true"><path d="M14 34c0-9 7-16 16-16s16 7 16 16" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="30" cy="40" r="4" stroke="currentColor" stroke-width="1.3"/></svg>
+
+  <div class="wrap hero-inner">
+    <span class="badge hero-anim d1"><span class="star">★</span> 5.0 on Google · Amman, Jordan</span>
+    <h1 class="logotype hero-anim d2">Julia<span class="dot">.</span>
+      <span class="logotype-sub">Accessories</span>
+    </h1>
+    <p class="hero-tagline hero-anim d3">Where every detail becomes a small treasure.</p>
+    <p class="hero-ar hero-anim d3">تفاصيل صغيرة… تُصبح كنزاً</p>
+    <div class="hero-actions hero-anim d4">
+      <a class="btn btn-wa" href="https://wa.me/962796510216" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.9c0 1.9.5 3.76 1.46 5.4L2 22l4.85-1.27a9.9 9.9 0 0 0 5.19 1.48h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.88.76.77-2.8-.2-.29a8.23 8.23 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42l-.48-.01c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+        Message us on WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#collections">Explore Collections</a>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="pad" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <p class="eyebrow reveal">Our Story</p>
+      <h2 class="section-title reveal" data-d="1" style="margin-top:.8rem">The joy of the<br><em>finishing touch.</em></h2>
+      <p class="reveal" data-d="2"><span class="drop">J</span>ulia began with a simple belief — that the right accessory doesn't just complete a look, it tells a story. Tucked into the heart of Amman, our boutique is a quiet little world of earrings that catch the light, necklaces that start conversations, and gifts that feel wrapped in intention.</p>
+      <p class="reveal" data-d="2">Every piece is chosen by hand, for the woman who notices the small things. Come in, take your time, and let us help you find the one that feels like <em style="font-family:var(--serif);color:var(--gold-deep)">you</em>.</p>
+      <div class="about-stats reveal" data-d="3">
+        <div class="stat"><b>5.0</b><span>Google Rating</span></div>
+        <div class="stat"><b>6</b><span>Curated Lines</span></div>
+        <div class="stat"><b>1:1</b><span>Personal Styling</span></div>
+      </div>
+    </div>
+    <aside class="about-aside reveal" data-d="2">
+      <svg class="necklace" viewBox="0 0 240 160" fill="none" aria-hidden="true">
+        <path d="M20 20 C 70 90, 170 90, 220 20" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <circle cx="60" cy="58" r="3" fill="currentColor"/>
+        <circle cx="95" cy="74" r="3" fill="currentColor"/>
+        <circle cx="145" cy="74" r="3" fill="currentColor"/>
+        <circle cx="180" cy="58" r="3" fill="currentColor"/>
+        <path d="M120 82 l14 20 -14 34 -14 -34 z" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+        <path d="M106 102 h28" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="120" cy="112" r="4" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+      <h3>Curated with care, worn with joy.</h3>
+      <p>A boutique built on detail — the kind you feel the moment you walk in.</p>
+      <span class="sig">— Julia</span>
+    </aside>
+  </div>
+</section>
+
+<!-- ===================== COLLECTIONS ===================== -->
+<section class="pad" id="collections" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal">What we love</span>
+      <h2 class="section-title reveal" data-d="1">The <em>Collections</em></h2>
+      <div class="rule reveal" data-d="2" style="width:min(320px,60%)">
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0l6 6-6 6-6-6 6-6z" fill="currentColor"/></svg>
+      </div>
+      <p class="lede reveal" data-d="2">Six little worlds to explore — each hand-picked, each waiting to become someone's favourite.</p>
+    </div>
+
+    <div class="cards">
+      <!-- Earrings -->
+      <article class="card reveal" data-d="1">
+        <span class="card-num">01</span>
+        <svg class="card-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M24 16v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M24 22c-6 0-8 6-8 11a8 8 0 0016 0c0-5-2-11-8-11z" stroke="currentColor" stroke-width="1.6"/><circle cx="24" cy="33" r="3" fill="currentColor"/></svg>
+        <div>
+          <h3>Earrings</h3>
+          <span class="ar">أقراط</span>
+          <p>Studs, hoops & statement drops to catch the light.</p>
+        </div>
+      </article>
+      <!-- Necklaces -->
+      <article class="card reveal" data-d="2">
+        <span class="card-num">02</span>
+        <svg class="card-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12c6 14 26 14 32 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M24 26l5 7-5 10-5-10 5-7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="24" cy="38" r="2" fill="currentColor"/></svg>
+        <div>
+          <h3>Necklaces</h3>
+          <span class="ar">قلائد</span>
+          <p>Delicate chains and pendants that start conversations.</p>
+        </div>
+      </article>
+      <!-- Bracelets -->
+      <article class="card reveal" data-d="3">
+        <span class="card-num">03</span>
+        <svg class="card-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><ellipse cx="24" cy="24" rx="15" ry="11" stroke="currentColor" stroke-width="1.6"/><circle cx="24" cy="13" r="3.5" fill="currentColor"/><path d="M9 24h30" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3" opacity=".6"/></svg>
+        <div>
+          <h3>Bracelets</h3>
+          <span class="ar">أساور</span>
+          <p>Bangles, cuffs & charms to layer just so.</p>
+        </div>
+      </article>
+      <!-- Rings -->
+      <article class="card reveal" data-d="1">
+        <span class="card-num">04</span>
+        <svg class="card-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="28" r="12" stroke="currentColor" stroke-width="1.6"/><path d="M18 16l6-8 6 8-6 5-6-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M18 16h12" stroke="currentColor" stroke-width="1.6"/></svg>
+        <div>
+          <h3>Rings</h3>
+          <span class="ar">خواتم</span>
+          <p>Stackable bands and little sparkles for every finger.</p>
+        </div>
+      </article>
+      <!-- Watches -->
+      <article class="card reveal" data-d="2">
+        <span class="card-num">05</span>
+        <svg class="card-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M24 20v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M18 15l1-6h10l1 6M18 33l1 6h10l1-6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <div>
+          <h3>Watches</h3>
+          <span class="ar">ساعات</span>
+          <p>Timeless faces to finish the everyday look.</p>
+        </div>
+      </article>
+      <!-- Gifts -->
+      <article class="card reveal" data-d="3">
+        <span class="card-num">06</span>
+        <svg class="card-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="12" y="20" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M10 20h28v-4H10zM24 16v22" stroke="currentColor" stroke-width="1.6"/><path d="M24 16c-3-6-9-4-6 0zM24 16c3-6 9-4 6 0z" stroke="currentColor" stroke-width="1.6"/></svg>
+        <div>
+          <h3>Gifts</h3>
+          <span class="ar">هدايا</span>
+          <p>Beautifully wrapped, ready for someone special.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BESPOKE SHOWCASE ===================== -->
+<section class="pad" id="bespoke" style="padding-top:0">
+  <div class="wrap">
+    <div class="showcase reveal">
+      <div class="showcase-copy">
+        <span class="eyebrow">Featured · Bespoke</span>
+        <h2>Looking for something<br><em>truly yours?</em></h2>
+        <p>Tell us the occasion — a gift, a celebration, a little treat for yourself — and we'll help you put together a personalised set from the collection. Layered, mixed, and matched to feel entirely your own.</p>
+        <a class="btn btn-wa" href="https://wa.me/962796510216?text=Hi%20Julia%2C%20I%27d%20love%20help%20putting%20together%20a%20bespoke%20set." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.9c0 1.9.5 3.76 1.46 5.4L2 22l4.85-1.27a9.9 9.9 0 0 0 5.19 1.48h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.88.76.77-2.8-.2-.29a8.23 8.23 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42l-.48-.01c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+          Start a bespoke chat
+        </a>
+      </div>
+      <div class="showcase-art" aria-hidden="true">
+        <div class="gem-stage">
+          <div class="gem-ring"></div>
+          <div class="gem-ring r2"></div>
+          <div class="gem-ring r3"></div>
+          <div class="gem-spin"><span class="gem-dot"></span></div>
+          <div class="gem-spin rev"><span class="gem-dot"></span></div>
+          <div class="gem-core">
+            <svg viewBox="0 0 100 100" fill="none"><path d="M25 35h50l-25 45zM25 35l10-15h30l10 15M25 35l25 45M75 35L50 80M35 20L50 35 65 20M50 35v45M42 20l-7 15M58 20l7 15" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VISIT / HOURS / MAP ===================== -->
+<section class="pad" id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal">Come see us</span>
+      <h2 class="section-title reveal" data-d="1">Visit the <em>boutique</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="map-shell reveal" data-d="1">
+        <iframe
+          src="https://maps.google.com/maps?q=31.982091999999998,35.926567299999995&z=17&hl=ar&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Julia Accessories location on Google Maps"></iframe>
+      </div>
+      <div class="visit-card reveal" data-d="2">
+        <h3>Find us</h3>
+        <div class="visit-row">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+          <div>
+            <div class="k">Address</div>
+            <div class="v">Dahiyat Al Ameer Hassan, Al Ayyam, Amman, Jordan
+              <span class="ar">ضاحية الأمير حسن، الأيام، عمّان</span>
+            </div>
+          </div>
+        </div>
+        <div class="visit-row">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <div>
+            <div class="k">Opening Hours</div>
+            <div class="hours-note" style="margin-top:.4rem">
+              <div class="en">Contact us for opening hours</div>
+              <div class="ar">تواصل لمعرفة أوقات العمل</div>
+            </div>
+          </div>
+        </div>
+        <a class="btn btn-dark" style="width:100%" href="https://maps.google.com/?cid=13277022734234452292&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-7.5L4 12z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="pad" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <span class="eyebrow">Let's talk</span>
+      <h2 style="margin-top:.9rem">A message away from<br><em>your next treasure.</em></h2>
+      <p>Have something in mind, or just want to browse together? Send us a message on WhatsApp — we love a good chat.
+        <span class="phone">+962 7 9651 0216</span>
+      </p>
+      <div class="contact-actions">
+        <a class="btn btn-wa" href="https://wa.me/962796510216" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.9c0 1.9.5 3.76 1.46 5.4L2 22l4.85-1.27a9.9 9.9 0 0 0 5.19 1.48h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.88.76.77-2.8-.2-.29a8.23 8.23 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42l-.48-.01c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="tel:+962796510216">Call us</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.4 4.2 4.8.9-3.4 3.5.7 4.8L12 18l-4.5 2.4.7-4.8L4.8 12l4.8-1L12 2z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+      <span class="name">Julia<span style="color:var(--rose-deep)">.</span></span>
+      <span class="tag">Fine Accessories · Amman</span>
+    </div>
+    <div class="footer-meta">
+      <p>Dahiyat Al Ameer Hassan, Al Ayyam, Amman, Jordan</p>
+      <p style="margin-top:.4rem"><a href="https://wa.me/962796510216" target="_blank" rel="noopener">+962 7 9651 0216</a> · WhatsApp</p>
+      <p style="margin-top:.4rem">5.0 ★ on Google</p>
+    </div>
+  </div>
+  <div class="wrap credits">
+    <span class="aro">Demo by ARO Solutions · <a href="https://aro.solutions" target="_blank" rel="noopener">aro.solutions</a></span>
+    <span class="ar"><a href="https://aro.solutions" target="_blank" rel="noopener" style="color:var(--gold-deep)">صُمّم بواسطة ARO Solutions</a></span>
+    <span class="portfolio">Also in our portfolio: <a href="https://khalilijewellery.com" target="_blank" rel="noopener">Khalili Jewellery</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* sticky condensing header */
+  var header = document.getElementById('header');
+  var onScroll = function(){
+    if(window.scrollY > 24){ header.classList.add('scrolled'); }
+    else { header.classList.remove('scrolled'); }
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* scroll-reveal */
+  var items = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    items.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    items.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
